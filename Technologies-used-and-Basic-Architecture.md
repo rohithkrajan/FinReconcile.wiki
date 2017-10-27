@@ -4,7 +4,7 @@
 * Bootstrap,Jquery
 * Specflow for BDD (http://specflow.org/) 
 * Microsoft Azure for **Hosting**
-* Visual Studio Team services for **Continuous Delivery/Continuous Integration**
+* CI/CD is implemented for this project using Visual Studio Team services .Any code change in master branch is automatically built, tested and deployed to http://finreconcile.azurewebsites.net/ 
 * Living Documentation Generation using http://www.picklesdoc.com/
 
 ### Build 
