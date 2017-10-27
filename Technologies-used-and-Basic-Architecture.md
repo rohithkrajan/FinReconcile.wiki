@@ -7,7 +7,13 @@
 * Visual Studio Team services for **Continuous Delivery/Continuous Integration**
 * Living Documentation Generation using http://www.picklesdoc.com/
 
-### Architecture
+### Build 
 
-This has a simple MVC based web application ,Simple Clean/Onion Architecture is followed 
+* do a git clone
+* restore packages  in the src directory
+    nuget restore
+* msbuild finreconcile.sln
 
+### Debug it yourself
+
+You need Visual studio 2017 to debug and work on this project
