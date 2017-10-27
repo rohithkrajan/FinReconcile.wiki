@@ -48,3 +48,6 @@ You can any number of Rule to a RuleSet
 
             `_reconcileEvaluator = new RuleSetEvaluator(_ruleSet);`
             `_reconciledItem=_reconcileEngine.Evaluate(trans1,trans2);`
+
+More Details can be found in the BDD specs http://finreconcile.azurewebsites.net/docs/Index.html?feature=Rules.feature
+and related 
