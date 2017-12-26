@@ -1,10 +1,10 @@
  
 ### a RuleEngine is used match the transactions for reconciliation. Following are the concepts used
 
-* Rule -A Rule can be defined to apply any logic between any fields of Two transactions(Client and Tutuka)
+* Rule -A Rule can be defined to apply any logic between any fields of Two transactions(Client and Bank)
 * RuleSet -can contain single or multiple Rules which defines whether two transactions match.
 * RuleEvaluator - evaluates a ruleset against two transaction and return if it can be reconciled or not.
-* ReconcileEngine - will use any number of RuleEvaluators and reconcile a collection of client and tutuka transactions.First RuleEvaluator will go through all transactions and find match second RuleEvaluator goes through remaining unmatched transactions and it goes on like this. 
+* ReconcileEngine - will use any number of RuleEvaluators and reconcile a collection of client and bank transactions.First RuleEvaluator will go through all transactions and find match second RuleEvaluator goes through remaining unmatched transactions and it goes on like this. 
 
 #### A simple rule will look like
 
